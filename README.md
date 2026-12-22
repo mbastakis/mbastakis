@@ -69,7 +69,7 @@
 
 - 🌹 **[nocturne-rose](https://github.com/mbastakis/nocturne-rose)** - Canonical palette and generated artifacts for the Nocturne Rose theme
 - ⌨️ **[glove80](https://github.com/mbastakis/glove80)** - Custom Glove80 keyboard configuration
-- 📝 **[blog](https://github.com/mbastakis/blog)** - Personal blog
+- 🖥️ **[mbastakis.com](https://mbastakis.com)** - My desk in 3D, and my blog
 
 ### 🗄️ Earlier Work
 
@@ -107,7 +107,7 @@
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/Michail_Bastakis-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michail-bastakis-004431170/)
-[![Website](https://img.shields.io/badge/mbastakis.com-FF5722?style=flat-square&logo=safari&logoColor=white)](https://www.mbastakis.com)
+[![Website](https://img.shields.io/badge/mbastakis.com-FF5722?style=flat-square&logo=safari&logoColor=white)](https://mbastakis.com)
 [![Discord](https://img.shields.io/badge/Tobi_Kadachi-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discordapp.com/users/Tobi%20Kadachi#8732)
 [![Email](https://img.shields.io/badge/mbastakis@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mbastakis@gmail.com)
 [![GitHub](https://img.shields.io/badge/Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mbastakis)
