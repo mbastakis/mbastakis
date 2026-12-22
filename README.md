@@ -106,7 +106,7 @@
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/Michail_Bastakis-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michail-bastakis-004431170/)
+[![LinkedIn](https://img.shields.io/badge/Michail_Bastakis-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mbastakis/)
 [![Website](https://img.shields.io/badge/mbastakis.com-FF5722?style=flat-square&logo=safari&logoColor=white)](https://mbastakis.com)
 [![Discord](https://img.shields.io/badge/Tobi_Kadachi-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discordapp.com/users/Tobi%20Kadachi#8732)
 [![Email](https://img.shields.io/badge/mbastakis@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mbastakis@gmail.com)
